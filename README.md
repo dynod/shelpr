@@ -1,0 +1,2 @@
+# shelpr
+Shell configuration helpers
