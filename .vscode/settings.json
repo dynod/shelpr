@@ -24,7 +24,8 @@
         "dynod",
         "nmk",
         "pypi",
-        "buildenv"
+        "buildenv",
+        "shelpr"
     ],
     "python.testing.pytestEnabled": false,
     "files.watcherExclude": {

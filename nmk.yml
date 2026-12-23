@@ -14,9 +14,7 @@ refs:
 # Project configuration
 config:
   # Extra project settings
-  pythonProjectFileItems:
-    project:
-      description: Shell configuration helper
+  projectDescription: Shell configuration helper
 
   # Disable python source/build/doc processing
   pythonHasSourceFiles: false
@@ -26,3 +24,23 @@ config:
   # On Github, no need for multiple python versions, just use the min one
   githubPythonVersions:
     - ${pythonMinVersion}
+
+  # Rust dependencies
+  rustDependencies:
+    # Command line parser
+    clap:
+      version: "4.6"
+      features:
+        - derive
+
+    # For clap styling (colored mode)
+    clap-cargo: "0.19"
+
+  # CLI snippets for documentation
+  docSnippets:
+    main-cli.txt: ${rustTargetFolder}/debug/shelpr --help
+
+  # Extra VS Code settings
+  vscodeSettingsItems:
+    cSpell.words:
+      - shelpr

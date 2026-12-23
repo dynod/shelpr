@@ -13,6 +13,7 @@ classifiers = [
 ]
 dependencies = []
 description = "Shell configuration helper"
+license = "MIT"
 
 [[project.authors]]
 name = "The dynod project"
@@ -24,10 +25,8 @@ name = "The dynod project"
 file = "README.md"
 content-type = "text/markdown"
 
-[project.license]
-text = "MIT License"
-
 [project.urls]
+Documentation = "https://shelpr.readthedocs.io/"
 Homepage = "https://github.com/dynod/shelpr"
 Repository = "https://github.com/dynod/shelpr"
 Issues = "https://github.com/dynod/shelpr/issues?q=is%3Aopen+is%3Aissue"
@@ -47,21 +46,4 @@ dev = [
 cache-keys = [
     {file = "pyproject.toml"},
     {git = {commit = true,tags = true}},
-]
-
-[tool.ruff]
-line-length = 160
-
-[tool.ruff.lint]
-select = [
-    "E",
-    "F",
-    "UP",
-    "B",
-    "SIM",
-    "I",
-]
-ignore = [
-    "E203",
-    "E501",
 ]

@@ -1,3 +1,0 @@
-# Some chapter
-
-## Some sub chapter
