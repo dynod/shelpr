@@ -1,0 +1,28 @@
+# Plugin references
+refs:
+  - pip://nmk-github!plugin.yml
+  - pip://nmk-badges!plugin.yml
+  - pip://nmk-python!plugin.yml
+  - pip://nmk-rust!plugin.yml
+  - pip://nmk-vscode!plugin.yml
+  - pip://nmk-doc!plugin.yml
+  - <workspace>/shared.yml
+  - workspace:
+      local: ../../shared
+      remote: github://dynod/workspace/main/shared
+
+# Project configuration
+config:
+  # Extra project settings
+  pythonProjectFileItems:
+    project:
+      description: Shell configuration helper
+
+  # Disable python source/build/doc processing
+  pythonHasSourceFiles: false
+  pythonBuildEnabled: false
+  pythonDocEnabled: false
+
+  # On Github, no need for multiple python versions, just use the min one
+  githubPythonVersions:
+    - ${pythonMinVersion}
