@@ -1,9 +1,9 @@
-# Documentation for shelpr
+# Documentation for shelpr tool
 
-Add here some introduction text...
+The **`shelpr`** tool is a portable shell configuration helper and wrapper.
 
 ```{toctree}
 :caption: 'Contents'
 :maxdepth: 2
-subchapter
+cli
 ```

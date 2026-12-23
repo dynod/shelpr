@@ -1,0 +1,7 @@
+Shell configuration helper
+
+Usage: shelpr
+
+Options:
+  -h, --help     Print help
+  -V, --version  Print version
